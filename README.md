@@ -1,9 +1,9 @@
 ## Hi, i'm Adl Rafael 👋
 
-# Backend Developer | API Design | Problem Solver
+# Backend Developer | Cybersecurity student
 Backend-focused building scalable systems and clean APIs.
-Currently working on improving architecture design, 
-authentication systems, and performance optimization. Currently learning cybersecurity.
+Currently working on improving and making new cybersecurity skills. 
+Focused in vulnerability detection and explotation. 
 
 # Tech Stack
 - Python
@@ -31,45 +31,10 @@ Features:
 👉 https://github.com/RaAdlDev/ServicesMarketplace
 Note: frontend in process
 
-🔷Content Manager
-Features:
--JWT authentication
--Roles
--Pagination
--Websockets
--Tests
--SQLAlchemy
-👉 https://github.com/RaAdlDev/content-manager
-
-🔷ChattBox
-Features:
--WebSockets
--Roles
--PostgreSQL
--Full CRUD
--SQLAlchemy
-👉 https://github.com/RaAdlDev/ChatterBox
-
-🔷inventory-management 
-Features:
--WebHooks
--Roles
--Full CRUD
--SQLAlchemy
-👉 https://github.com/RaAdlDev/inventory-management-
-
-🔷payments-api
-Features:
--WebHooks
--PostgreSql
--Stripe
--JWT auth
-👉 https://github.com/RaAdlDev/payments-api
-
 # Working On
-- Cybersecurity and networking projects
-- Frontend design
-- FullStack Development
+- SIEM project
+- Python scripts for exploitation and scanning
+- Building low level tools 
 
 # Contact
 - GitHub: https://github.com/RaAdlDev
