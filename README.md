@@ -19,17 +19,6 @@ Focused in vulnerability detection and explotation.
 - CSS
 - Javscript
 
-# 📌 Featured Projects
-🔷Services Marketplace:
-Features:
--Docker
--Stripe escrow
--Roles
--Websockets
--Tests
--SQLAlchemy
-👉 https://github.com/RaAdlDev/ServicesMarketplace
-Note: frontend in process
 
 # Working On
 - SIEM project
