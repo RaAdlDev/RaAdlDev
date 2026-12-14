@@ -21,9 +21,9 @@ Focused in vulnerability detection and explotation.
 
 
 # Working On
-- SIEM project
-- Python scripts for exploitation and scanning
-- Building low level tools 
+- Homelabing and creating my own cybersecurity enviroment
+- Python scripts for exploitation, scanning and defense
+- Building and understanding basic tools
 
 # Contact
 - GitHub: https://github.com/RaAdlDev
