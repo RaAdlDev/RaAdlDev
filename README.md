@@ -1,6 +1,7 @@
 ## Hi, i'm Adl Rafael 👋
 
 # Backend Developer | Cybersecurity student
+Passionate IT student and autodidact.
 Backend-focused building scalable systems and clean APIs.
 Currently working on improving and making new cybersecurity skills. 
 Focused in vulnerability detection and explotation. 
